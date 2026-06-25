@@ -26,7 +26,7 @@ Found and reported bugs in REST API testing tools while running the Defects4REST
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#36 — Graph init hangs indefinitely on large specs (Mastodon, SeaweedFS)](https://github.com/selab-gatech/autoresttest/issues/36) | Acknowledged |
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#31 — Value table generation stuck 1hr+ with no output on Podman spec](https://github.com/selab-gatech/autoresttest/issues/31) | Acknowledged |
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#30 — No support for custom API key headers (e.g. `DOLAPIKEY`)](https://github.com/selab-gatech/autoresttest/issues/30) | Feature added |
-| [EvoMaster](https://github.com/WebFuzzing/EvoMaster) | [#1400 — `IllegalArgumentException: invalid start or end` crash during Dolibarr testing](https://github.com/WebFuzzing/EvoMaster/issues/1400) | Reported |
+| [EvoMaster](https://github.com/WebFuzzing/EvoMaster) | [#1400 — `IllegalArgumentException: invalid start or end` crash during Dolibarr testing](https://github.com/WebFuzzing/EvoMaster/issues/1400) | Fixed by maintaine |
 
 ---
 
