@@ -1,6 +1,6 @@
 # Rahil Mehta
 
-M.S. Computer Science @ Oregon State University (graduating July 2026).  
+M.S. Computer Science @ Oregon State University (June 2026).  
 I build testing infrastructure, REST API tooling, and local-first tools.
 
 ---
@@ -26,7 +26,7 @@ Found and reported bugs in REST API testing tools while running the Defects4REST
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#36 — Graph init hangs indefinitely on large specs (Mastodon, SeaweedFS)](https://github.com/selab-gatech/autoresttest/issues/36) | Acknowledged |
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#31 — Value table generation stuck 1hr+ with no output on Podman spec](https://github.com/selab-gatech/autoresttest/issues/31) | Acknowledged |
 | [AutoRestTest](https://github.com/selab-gatech/autoresttest) | [#30 — No support for custom API key headers (e.g. `DOLAPIKEY`)](https://github.com/selab-gatech/autoresttest/issues/30) | Feature added |
-| [EvoMaster](https://github.com/WebFuzzing/EvoMaster) | [#1400 — `IllegalArgumentException: invalid start or end` crash during Dolibarr testing](https://github.com/WebFuzzing/EvoMaster/issues/1400) | Fixed by maintaine |
+| [EvoMaster](https://github.com/WebFuzzing/EvoMaster) | [#1400 — `IllegalArgumentException: invalid start or end` crash during Dolibarr testing](https://github.com/WebFuzzing/EvoMaster/issues/1400) | Fixed by maintainer |
 
 ---
 
@@ -34,10 +34,11 @@ Found and reported bugs in REST API testing tools while running the Defects4REST
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
+| [MicroDuck x AIProbe](https://github.com/rahilmehta-dev/microduck-aiprobe) | Failure testing for a robot RL policy in MuJoCo — 1,000 generated tasks, plus a planner that finds which failures were winnable | Python · MuJoCo · AIProbe |
 | [ScrollTone](https://github.com/rahilmehta-dev/ScrollTone) | Self-hosted EPUB→audiobook converter — 19 voices, multi-character speaker attribution via local LLM | Python · FastAPI · Kokoro TTS · Ollama · Docker |
-| [ShowUp](https://github.com/rahilmehta-dev/ShowUp) | iOS habit tracker — geofence-based auto-completion, Live Activity on Dynamic Island, SwiftData persistence | Swift · SwiftUI · CoreLocation · ActivityKit |
+| [ShowUp](https://github.com/rahilmehta-dev/ShowUp) | iOS habit tracker — geofence-based auto-completion, Live Activity on Dynamic Island, SwiftData persistence | Swift · SwiftUI · CoreLocation · ActivityKit · SwiftData |
 | [FocusFeed](https://github.com/rahilmehta-dev/FocusFeed) | YouTube pre-filter using a local MLX vision model — scores videos by mood before you watch them | Python · FastAPI · MLX · SSE · Apple Silicon |
-| [mornin-cli](https://github.com/rahilmehta-dev/mornin-cli) | Morning standup generator from git commits via local LLM | Python · Ollama |
+| [mornin-cli](https://github.com/rahilmehta-dev/mornin-cli) | Morning standup generator from git commits via local LLM | Python · Ollama · CLI |
 
 ---
 
