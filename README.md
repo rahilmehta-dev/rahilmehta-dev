@@ -1,17 +1,17 @@
 # Rahil Mehta
 
 M.S. Computer Science @ Oregon State University (June 2026).  
-I build testing infrastructure, REST API tooling, and local-first tools.
+I build backend systems, LLM pipelines, and testing tools.
 
 ---
 
 ### Research
 
 **[Defects4REST](https://github.com/ANSWER-OSU/Defects4REST)** — ICSE 2026, First Author  
-A benchmark of 110 real-world REST API defects across 12 open-source projects (Dolibarr, Mastodon, Podman, Kafka-REST, NetBox, and more). Includes single-command Docker deployment, bug-specific environment initialization, and OpenAPI specs per defect. Used to evaluate four automated REST API testing tools across 600+ hours of HPC test campaigns.
+A benchmark of 110 real-world REST API defects across 12 open-source projects (Dolibarr, Mastodon, Podman, Kafka-REST, NetBox, and more). Includes single-command Docker deployment, bug-specific environment initialization, and OpenAPI specs per defect. Used to evaluate four automated REST API testing tools over 600 HPC runs on 30 defects; they caught only 10%.
 
-**[Differential Testing for Autonomous Systems](https://ojs.aaai.org/index.php/AAAI-SS/article/view/36877)** — AAAI Fall Symposium 2025, Co-First Author  
-Built environment/task generation and feasibility detection for uncovering systemic errors in autonomous systems using reinforcement learning.
+**[AIProbe](https://github.com/ANSWER-OSU/AIProbe)** — AAAI Fall Symposium 2025, Co-First Author  
+Differential testing for autonomous agents. Found up to 12x more anomalies than MDPFuzz and CureFuzz across five RL domains, and raised state coverage from 46% to 99.9%.
 
 ---
 
@@ -44,7 +44,7 @@ Found and reported bugs in REST API testing tools while running the Defects4REST
 
 ### Stack
 
-Python · Docker · FastAPI · REST APIs · Swift · SwiftUI · Bash · C#
+Python · C# · ASP.NET Core · FastAPI · REST APIs · Docker · Ollama · LangChain · MongoDB · SQL · Bash · Swift
 
 ---
 
